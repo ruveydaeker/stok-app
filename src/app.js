@@ -27,6 +27,7 @@ module.exports = app;
 if (require.main === module) {
   const port = process.env.APP_PORT;
   const env = process.env.APP_ENV || 'development';
+  const host = process.env.APP_HOST || '127.0.0.1';
   if (!port) {
     console.error('APP_PORT is not set. Copy .env.example to .env and try again.');
     process.exit(1);
@@ -35,4 +36,5 @@ if (require.main === module) {
     console.log(`stok-app (${env}) listening on http://${host}:${port}`);
   });
 }
+
 
